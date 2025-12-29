@@ -1,0 +1,2562 @@
+[
+  {
+    "name": "Church of God of Prophecy",
+    "osm_id": 356602177,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lexington Church of Christ",
+    "osm_id": 356602189,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Manly Memorial Baptist Church",
+    "osm_id": 356602199,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "New Hope Church of God in Christ",
+    "osm_id": 356602203,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Randolph Street United Methodist Church",
+    "osm_id": 356602205,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Rockbridge County Administrative Offices",
+    "osm_id": 367989474,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "150",
+      "city": null,
+      "state": "VA",
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lejeune Hall",
+    "osm_id": 367990937,
+    "address": {
+      "street": "VMI Parade",
+      "housenumber": "418",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Brew Ridge Taps",
+    "osm_id": 367991246,
+    "address": {
+      "street": "East Nelson Street",
+      "housenumber": "11",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Phi Gamma Delta (FIJI) Fraternity House",
+    "osm_id": 367991364,
+    "address": {
+      "street": "West Preston Street",
+      "housenumber": "112",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Hillel Cafe",
+    "osm_id": 2417303707,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Alvin-Dennis",
+    "osm_id": 2957218455,
+    "address": {
+      "street": "West Washington Street",
+      "housenumber": "102",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Sweet Treats",
+    "osm_id": 2957218456,
+    "address": {
+      "street": "West Washington Street",
+      "housenumber": "19",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Purveyors on Main",
+    "osm_id": 2967962733,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "29",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Colonna & Associates, Inc.",
+    "osm_id": 2967962833,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "25",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Pronto",
+    "osm_id": 2967963633,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "26",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Campbell Insurace",
+    "osm_id": 2995509778,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "115",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "House Mountain Yard Company",
+    "osm_id": 2995509779,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "117",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Southern Girls",
+    "osm_id": 2995509780,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "121",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Rockbridge Mutual Fire Insurance",
+    "osm_id": 2995509789,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "156",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Matsumoto",
+    "osm_id": 2995509791,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "159",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Sugar Maple Trading Co",
+    "osm_id": 2995509792,
+    "address": {
+      "street": "North Main Street",
+      "housenumber": "16",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "William B. McClung",
+    "osm_id": 2995509795,
+    "address": {
+      "street": "North Main Street",
+      "housenumber": "18",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Ravenhorst Associates",
+    "osm_id": 2995509796,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "19",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Buck's Barber Shop",
+    "osm_id": 2995509805,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "205",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Hess and Co",
+    "osm_id": 2995509813,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "22",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Pappagallo",
+    "osm_id": 2995509816,
+    "address": {
+      "street": "North Main Street",
+      "housenumber": "23",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Walkabout Outfitters",
+    "osm_id": 2995509817,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "23",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Cindy's Salon",
+    "osm_id": 2995509820,
+    "address": {
+      "street": "North Main Street",
+      "housenumber": "25",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Cheese To You",
+    "osm_id": 2995516740,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "32",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Bistro on Main",
+    "osm_id": 2995516748,
+    "address": {
+      "street": "North Main Street",
+      "housenumber": "8",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Niko's Grille",
+    "osm_id": 2995516749,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "167",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lexington Running Shop",
+    "osm_id": 3021396949,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "41",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Globowl",
+    "osm_id": 3021396950,
+    "address": {
+      "street": "West Nelson Street",
+      "housenumber": "3",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Just Games",
+    "osm_id": 3021396951,
+    "address": {
+      "street": "West Nelson Street",
+      "housenumber": "29",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "The Irish Barber",
+    "osm_id": 3037379833,
+    "address": {
+      "street": "North Main Street",
+      "housenumber": "22",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Downtown Books",
+    "osm_id": 3037380352,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "34",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Frame and Design",
+    "osm_id": 3037382337,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "126",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Cutting Edge",
+    "osm_id": 3040125080,
+    "address": {
+      "street": "West Nelson Street",
+      "housenumber": "117",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "The Bookery",
+    "osm_id": 3040125086,
+    "address": {
+      "street": "West Nelson Street",
+      "housenumber": "107",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Brix",
+    "osm_id": 3047840033,
+    "address": {
+      "street": "East Washington Street",
+      "housenumber": "4",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Appalachian Sage",
+    "osm_id": 3047840333,
+    "address": {
+      "street": "East Washington Street",
+      "housenumber": "9",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Cook Out",
+    "osm_id": 3071084533,
+    "address": {
+      "street": "East Nelson Street",
+      "housenumber": "455",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Taqueria Jalisco",
+    "osm_id": 3075898533,
+    "address": {
+      "street": "East Nelson Street",
+      "housenumber": "453",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Virginia ABC",
+    "osm_id": 3075898733,
+    "address": {
+      "street": "East Nelson Street",
+      "housenumber": "445",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lexington Coffee Shop",
+    "osm_id": 3077366195,
+    "address": {
+      "street": "West Washington Street",
+      "housenumber": "9",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lexington Reflexology",
+    "osm_id": 3138879230,
+    "address": {
+      "street": "West Nelson Street",
+      "housenumber": "9",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Hamric & Sheridan Jewelers",
+    "osm_id": 3138879231,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Hatterwick",
+    "osm_id": 3138880629,
+    "address": {
+      "street": "West Nelson Street",
+      "housenumber": "13",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Perkins & Orrison",
+    "osm_id": 3138880729,
+    "address": {
+      "street": "West Nelson Street",
+      "housenumber": "17",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Celtic Tides",
+    "osm_id": 3138880829,
+    "address": {
+      "street": "South Jefferson Street",
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Edward Jones",
+    "osm_id": 3632904893,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Intimate U",
+    "osm_id": 3632904993,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Skin Is In Esthetics",
+    "osm_id": 3632904994,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Kirchner & Associates Architects",
+    "osm_id": 3632905093,
+    "address": {
+      "street": "West Washington Street",
+      "housenumber": "18",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lizzie's of Lexington",
+    "osm_id": 3632905193,
+    "address": {
+      "street": "West Washington Street",
+      "housenumber": "16",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Magnolia House",
+    "osm_id": 3634674796,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "501",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lexington Nail Bar",
+    "osm_id": 3634679798,
+    "address": {
+      "street": "West Washington Street",
+      "housenumber": "31",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Nelson Gallery",
+    "osm_id": 3841514957,
+    "address": {
+      "street": "West Washington Street",
+      "housenumber": "27",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Wolf & Co.",
+    "osm_id": 3841514959,
+    "address": {
+      "street": "West Washington Street",
+      "housenumber": "25",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "The Shenandoah Attic",
+    "osm_id": 3841514962,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "17",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Artists in Cahoots",
+    "osm_id": 3841515059,
+    "address": {
+      "street": "West Washington Street",
+      "housenumber": "21",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lexington Antiques",
+    "osm_id": 3841515157,
+    "address": {
+      "street": "West Washington Street",
+      "housenumber": "25",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Ladles and Linens",
+    "osm_id": 3841515258,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "13",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Southern Inn",
+    "osm_id": 3841515259,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "35",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Sterling Properties",
+    "osm_id": 3841523757,
+    "address": {
+      "street": "West Nelson Street",
+      "housenumber": "21",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Rockbridge Pharmacy",
+    "osm_id": 3842630553,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "146",
+      "city": null,
+      "state": null,
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Haywood's",
+    "osm_id": 3842630554,
+    "address": {
+      "street": "North Main Street",
+      "housenumber": "2",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "H&J Tire Co",
+    "osm_id": 3842630556,
+    "address": {
+      "street": "South Randolph Street",
+      "housenumber": "110",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Rockbridge Farmers Coop",
+    "osm_id": 3842630857,
+    "address": {
+      "street": "Waddell Street",
+      "housenumber": "645",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450-2200"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Donald's Meats",
+    "osm_id": 3865412608,
+    "address": {
+      "street": "McCorkle Extension Drive",
+      "housenumber": "194",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Francis Henney Smith",
+    "osm_id": 4153943244,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Ollie's Bargain Outlet",
+    "osm_id": 4936040668,
+    "address": {
+      "street": "East Midland Trail",
+      "housenumber": "78",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Virginia Military Institute Infirmary",
+    "osm_id": 5053729567,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Sheetz",
+    "osm_id": 6294803096,
+    "address": {
+      "street": "East Nelson Street",
+      "housenumber": "600",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Pit Stop",
+    "osm_id": 6925015201,
+    "address": {
+      "street": "East Midland Trail",
+      "housenumber": "60",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Exxon",
+    "osm_id": 6925015202,
+    "address": {
+      "street": "East Midland Trail",
+      "housenumber": "62",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "County Seat",
+    "osm_id": 7727672068,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Pole 1",
+    "osm_id": 7727678085,
+    "address": {
+      "street": "Furrs Mill Road",
+      "housenumber": null,
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Municipal Parking Lot",
+    "osm_id": 7754344563,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "NAPA Auto Parts",
+    "osm_id": 7965311413,
+    "address": {
+      "street": "East Midland Trail",
+      "housenumber": "85",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Carter Bank & Trust",
+    "osm_id": 7965311414,
+    "address": {
+      "street": "East Midland Trail",
+      "housenumber": "116",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "OneMain Financial",
+    "osm_id": 7965311417,
+    "address": {
+      "street": "East Midland Trail",
+      "housenumber": "102",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Food Lion",
+    "osm_id": 7965311421,
+    "address": {
+      "street": "East Midland Trail",
+      "housenumber": "84",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Chessie Nature Trail",
+    "osm_id": 9029937688,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "George Washington",
+    "osm_id": 9970788073,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Old Barracks Sentinel Box",
+    "osm_id": 9971317202,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Third Barracks Sentinel Box",
+    "osm_id": 9980312983,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Smoker's Post",
+    "osm_id": 9984300926,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Virginia Military Institute",
+    "osm_id": 9991666189,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Virginia Mourning Her Dead",
+    "osm_id": 9991666202,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Gillis Theatre",
+    "osm_id": 9991772968,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Thomas Jonathan “Stonewall” Jackson",
+    "osm_id": 10016685052,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "The Cannonball",
+    "osm_id": 10030894226,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Advance Auto Parts",
+    "osm_id": 11400814407,
+    "address": {
+      "street": "East Nelson Street",
+      "housenumber": "435",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Schewels Home",
+    "osm_id": 12195325786,
+    "address": {
+      "street": "East Nelson Street",
+      "housenumber": "485",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Orchid Massage",
+    "osm_id": 12195325802,
+    "address": {
+      "street": "East Midland Trail",
+      "housenumber": "88",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Clover",
+    "osm_id": 12247068153,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Bank of the James",
+    "osm_id": 12247115357,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Rockbridge Historical Society",
+    "osm_id": 12247157882,
+    "address": {
+      "street": "East Washington Street",
+      "housenumber": "101",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "The Second Hand",
+    "osm_id": 12248191873,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Salon dc",
+    "osm_id": 12248254796,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Home Town Barber Shop",
+    "osm_id": 12248294545,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Curated Interiors",
+    "osm_id": 12248307307,
+    "address": {
+      "street": "West Nelson Street",
+      "housenumber": "19",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Nelson Gallery",
+    "osm_id": 12248431794,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Pumpkinseeds",
+    "osm_id": 12248431797,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Edward Jones",
+    "osm_id": 12248431798,
+    "address": {
+      "street": "East Washington Street",
+      "housenumber": "103",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "VMI Store",
+    "osm_id": 12248431800,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Central District Elementary School",
+    "osm_id": 44643151,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Maury River Middle School",
+    "osm_id": 44643153,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "University Chapel",
+    "osm_id": 232824151,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Woods Creek Montessori School",
+    "osm_id": 233334682,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Saint Patricks Catholic Church",
+    "osm_id": 233882028,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Chi Psi Fraternity",
+    "osm_id": 233888837,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": "VA",
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lenfest Center for the Performing Arts",
+    "osm_id": 233894041,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": "VA",
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "First Baptist Church",
+    "osm_id": 233897590,
+    "address": {
+      "street": "North Main Street",
+      "housenumber": "103",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lexington Presbyterian Church",
+    "osm_id": 233898584,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Admissions Office",
+    "osm_id": 249237854,
+    "address": {
+      "street": "Letcher Avenue",
+      "housenumber": "309",
+      "city": null,
+      "state": "VA",
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Human Resources",
+    "osm_id": 249237875,
+    "address": {
+      "street": "Letcher Avenue",
+      "housenumber": "305",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Post Police",
+    "osm_id": 249237895,
+    "address": {
+      "street": "Letcher Avenue",
+      "housenumber": "301",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Inspector General's Office",
+    "osm_id": 249237897,
+    "address": {
+      "street": "Letcher Avenue",
+      "housenumber": "303",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Virginia Military Institute Health Center",
+    "osm_id": 249237915,
+    "address": {
+      "street": "Institute Hill",
+      "housenumber": "448",
+      "city": "Lexington",
+      "state": null,
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "North Institute Hill Parking",
+    "osm_id": 249237957,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Macado's",
+    "osm_id": 292184335,
+    "address": {
+      "street": "North Main Street",
+      "housenumber": "30",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "McCrum's",
+    "osm_id": 292184336,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Sheridan Inn & Restaurant",
+    "osm_id": 292184341,
+    "address": {
+      "street": "North Main Street",
+      "housenumber": "35",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Randolph Street Public Parking Lot",
+    "osm_id": 292322201,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Blue Lab Brewing",
+    "osm_id": 292322232,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Grand Home Furnishings",
+    "osm_id": 292322264,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "1",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Salerno Family Restaurant",
+    "osm_id": 293428274,
+    "address": {
+      "street": "South Jefferson Street",
+      "housenumber": "115",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "CornerStone Bank",
+    "osm_id": 293428280,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "54",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Wells Fargo",
+    "osm_id": 293428311,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "101",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Method Church Parking Lot",
+    "osm_id": 295792514,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Beameup Barbeque",
+    "osm_id": 354316960,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Goodwill",
+    "osm_id": 383924627,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Clark's Muffler and Brake Shop",
+    "osm_id": 383924702,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "The Gin",
+    "osm_id": 383924797,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "30",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Stop In Food Stores",
+    "osm_id": 383924855,
+    "address": {
+      "street": "North Main Street",
+      "housenumber": "113",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Rockbridge County Courthouse",
+    "osm_id": 383924859,
+    "address": {
+      "street": null,
+      "housenumber": "2009",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "City of Lexington Public Works",
+    "osm_id": 383925321,
+    "address": {
+      "street": "Shop Road",
+      "housenumber": "870",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lexington Prescription Center",
+    "osm_id": 383925416,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "800",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Good Shepherd Evangelical Lutheran Church",
+    "osm_id": 383925955,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Trinity United Methodist Church",
+    "osm_id": 383925991,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Blue Sky Bakery",
+    "osm_id": 383926001,
+    "address": {
+      "street": "West Nelson Street",
+      "housenumber": "125",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lexington Health Clinic",
+    "osm_id": 383926106,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Carilion Clinic",
+    "osm_id": 383926112,
+    "address": {
+      "street": "Spotswood Drive",
+      "housenumber": "100",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Stonewall Jackson House",
+    "osm_id": 383926173,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": "VA",
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lexington Baptist Church",
+    "osm_id": 383926288,
+    "address": {
+      "street": "Old Farm Road",
+      "housenumber": "75",
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Financial Aid Office",
+    "osm_id": 383926422,
+    "address": {
+      "street": "Letcher Avenue",
+      "housenumber": "307",
+      "city": null,
+      "state": "VA",
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Laundry Land",
+    "osm_id": 383926438,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Pure Eats",
+    "osm_id": 383926489,
+    "address": {
+      "street": "North Main Street",
+      "housenumber": "107",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Gospel Way Church of God in Christ",
+    "osm_id": 383926502,
+    "address": {
+      "street": "East Henry Street",
+      "housenumber": "109",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "The Georges",
+    "osm_id": 383926664,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lexington Visitors Center",
+    "osm_id": 383926675,
+    "address": {
+      "street": "East Washington Street",
+      "housenumber": "106",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "The Mayflower",
+    "osm_id": 383926741,
+    "address": {
+      "street": "South Main Street",
+      "housenumber": "409",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Goodwill",
+    "osm_id": 390531581,
+    "address": {
+      "street": "Woodcote Lane",
+      "housenumber": "8",
+      "city": "Lexington",
+      "state": "VA",
+      "postcode": "24450"
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Lenfest Lower Parking",
+    "osm_id": 414196818,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Tailor Shop",
+    "osm_id": 1087117513,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "Consessions",
+    "osm_id": 1090866664,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "George C. Marshall",
+    "osm_id": 1198540524,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  },
+  {
+    "name": "The Bowl",
+    "osm_id": 1229441026,
+    "address": {
+      "street": null,
+      "housenumber": null,
+      "city": null,
+      "state": null,
+      "postcode": null
+    },
+    "website": null,
+    "website_analysis": {
+      "url": null,
+      "notes": []
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": ".venv",
+			"path": "../.venv"
+		},
+		{
+			"name": "Website_finder",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
